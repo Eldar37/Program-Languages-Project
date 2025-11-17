@@ -1,0 +1,365 @@
+/* ANIMATIONS */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(255, 165, 0, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 165, 0, 0.6);
+    }
+}
+
+@keyframes rotateIn {
+    from {
+        opacity: 0;
+        transform: rotate(-10deg);
+    }
+    to {
+        opacity: 1;
+        transform: rotate(0);
+    }
+}
+
+/* ABOUT HERO SECTION */
+.about_hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 120px 0;
+    margin-top: 70px;
+    color: white;
+}
+
+.inner_about_hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about_content {
+    text-align: center;
+    max-width: 800px;
+}
+
+.about_content h1 {
+    color: white;
+    font-size: 56px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.about_content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+/* SKILLS SECTION */
+.skills_section {
+    background: white;
+    padding: 100px 0;
+}
+
+.skills_section h2 {
+    color: #1a202c;
+    margin-bottom: 60px;
+    font-size: 40px;
+}
+
+.inner_skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.skill_card {
+    position: relative;
+}
+
+.skill_card h3 {
+    color: #1a202c;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: left;
+    text-transform: none;
+}
+
+.skill_bar {
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill_progress {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+.skill_percent {
+    position: absolute;
+    top: -30px;
+    right: 0;
+    color: #667eea;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* EXPERIENCE SECTION */
+.experience_section {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 100px 0;
+}
+
+.experience_section h2 {
+    color: #1a202c;
+    margin-bottom: 60px;
+    font-size: 40px;
+}
+
+.inner_experience {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.experience_item {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.experience_item:hover {
+    transform: translateX(10px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+}
+
+.experience_item h3 {
+    color: #1a202c;
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-align: left;
+    text-transform: none;
+}
+
+.company {
+    color: #667eea;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.date {
+    color: #a0aec0;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* CONTACT SECTION */
+.contact_section {
+    background: white;
+    padding: 100px 0;
+}
+
+.contact_section h2 {
+    color: #1a202c;
+    margin-bottom: 60px;
+    font-size: 40px;
+}
+
+.inner_contact {
+    display: flex;
+    justify-content: center;
+}
+
+.contact_form {
+    width: 100%;
+    max-width: 600px;
+    background: #f8f9fa;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form_group {
+    margin-bottom: 25px;
+}
+
+.form_group label {
+    display: block;
+    color: #1a202c;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form_group input,
+.form_group textarea {
+    width: 100% !important;
+    padding: 12px 15px !important;
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    color: #1a202c !important;
+    background: white !important;
+    transition: all 0.3s ease !important;
+    font-family: inherit !important;
+}
+
+.form_group input::placeholder,
+.form_group textarea::placeholder {
+    color: #cbd5e0 !important;
+}
+
+.form_group input:focus,
+.form_group textarea:focus {
+    outline: none !important;
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+    background: white !important;
+}
+
+.contact_form button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.form_message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    display: none;
+}
+
+.form_message.success {
+    display: block;
+    background: rgba(34, 197, 94, 0.1);
+    color: #22c55e;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.form_message.error {
+    display: block;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .portfolio_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inner_skills {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about_content h1 {
+        font-size: 36px;
+    }
+
+    .contact_form {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about_hero {
+        padding: 80px 0;
+    }
+
+    .about_content h1 {
+        font-size: 28px;
+    }
+
+    .about_content p {
+        font-size: 16px;
+    }
+
+    .inner_skills {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio_section h2,
+    .experience_section h2,
+    .contact_section h2,
+    .skills_section h2 {
+        font-size: 28px;
+    }
+}
